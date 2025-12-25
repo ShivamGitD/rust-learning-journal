@@ -21,11 +21,11 @@ This command creates a new directory and project called hello_cargo.
 *$cd hello_cargo*  
 Now hello_cargo looks like as below-  
 * hello_cargo
-   1. .git
-   1. .gitignore
-   1. Cargo.toml
-   1. src
-      1. main.rs
+    1. .git
+    1. .gitignore
+    1. Cargo.toml
+    1. src
+        1. main.rs
 
 On running **$cargo new** git files won't be generated and you can override this by **$cargo new --vcs=git**
 
@@ -65,7 +65,7 @@ Cargo helps to organize projects.
 
 ### **$cargo build**
   This command creates an executable file in target/debug/hello_cargo which can be run with following-  
-  **$./target/debug/hello_cargo
+  **$./target/debug/hello_cargo**
 
 ### **$cargo run**
  A This command compile the code and then run the resultant executable all in one command.  
