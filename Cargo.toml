@@ -3,4 +3,13 @@ name = "rust-learning-journal"
 version = "0.1.0"
 edition = "2024"
 
+#Current-topic
+default-run = "guessing_game"
+
+#past-topics
+#default-run = "hello_world"
+
 [dependencies]
+
+# To install rand use cargo build and to update it latest version use cargo update
+rand = "0.8.5"
