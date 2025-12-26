@@ -4,10 +4,14 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "guessing_game"
+default-run = "control_flow"
 
 #past-topics
-#default-run = "hello_world"
+# default-run = "functions"
+# default-run = "data_types"
+# default-run = "variables"
+# default-run = "guessing_game"
+# default-run = "hello_world"
 
 [dependencies]
 

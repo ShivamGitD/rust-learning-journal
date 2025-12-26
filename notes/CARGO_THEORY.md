@@ -52,11 +52,11 @@ fn main() {
   println("Hello,world!");
 }
 ```
-Cargo has generated a "Hello, world!" program.
+- Cargo has generated a "Hello, world!" program.
 
-Cargo expects source files in *src* directory. The top-level directory is just for README files, license information, configuration files, and anything else not related to code.
+- Cargo expects source files in *src* directory. The top-level directory is just for README files, license information, configuration files, and anything else not related to code.
 
-Cargo helps to organize projects.
+- Cargo helps to organize projects.
 
 > [!NOTE]
 > **$cargo init** command will create Cargo.toml file automatically in current directory.
@@ -85,6 +85,6 @@ Cargo helps to organize projects.
 
 ## Building for Release -
 
-  To build Rust Project for final use, run the command ***$cargo build --release***.
-  This tells the compiler to spend extra time optimizing your code so the final program runs much faster and takes up less than your testing versions.
-  Once finished, your "production-ready" file will be waiting for you in the target/release/ folder.
+- To build Rust Project for final use, run the command ***$cargo build --release***.
+- This tells the compiler to spend extra time optimizing your code so the final program runs much faster and takes up less than your testing versions.
+- Once finished, your "production-ready" file will be waiting for you in the target/release/ folder.
