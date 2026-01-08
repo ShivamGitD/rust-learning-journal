@@ -4,9 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "refrencing_borrowing"
+default-run = "slice_type"
 
 #past-topics
+# default-run = "referencing_borrowing"
 # default-run = "ownership"
 # default-run = "control_flow"
 # default-run = "functions"
