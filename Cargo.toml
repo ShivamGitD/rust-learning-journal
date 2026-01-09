@@ -4,9 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "slice_type"
+default-run = "method"
 
 #past-topics
+# default-run = "struct_example"
+# default-run = "struct"
+# default-run = "slice_type"
 # default-run = "referencing_borrowing"
 # default-run = "ownership"
 # default-run = "control_flow"
