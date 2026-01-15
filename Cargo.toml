@@ -4,9 +4,12 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "method"
+default-run = "if_let_and_let_else"
 
 #past-topics
+# default-run = "match_control_flow"
+# default-run = "enum"
+# default-run = "method"
 # default-run = "struct_example"
 # default-run = "struct"
 # default-run = "slice_type"
