@@ -22,7 +22,7 @@ fn main() {
 
     /* Shadowing */
 
-    // uses "let" againg on same name variable
+    // uses "let" again on same name variable
     // re-declaration of same variable name discard it's previous value
     let x = 5;
 
