@@ -22,9 +22,9 @@ fn main() {
     //1..=100 -> means 100 incleded. [1, 100]
     //1..100 -> means 100 excluded. [1, 100)
     //In general, start..=end -> [start, end]
-    //in rand="0.9.0"(or higher) thread_rng()->rng() and gen_range()->random_range() are changed
-    let secret_number = rand::thread_rng().gen_range(1..=100);
-
+    //in rand="0.8.5" let secret_number = rand::thread_rng().gen_range(1..=100);
+    //in rand="0.9.0" (or higher) thread_rng()->rng() and gen_range()->random_range() are changed
+    let secret_number = rand::rng().random_range(0..=100);
     // loop keyword creates infinite loop
     loop {
         // println!("The secret number is: {secret_number}"); // used for testing
