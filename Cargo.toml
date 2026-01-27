@@ -4,9 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "packages_crates_modules"
+default-run = "vectors"
 
 #past-topics
+# default-run = "packages_crates_modules"
 # default-run = "if_let_and_let_else"
 # default-run = "match_control_flow"
 # default-run = "enum"
