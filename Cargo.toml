@@ -4,9 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "vectors"
+default-run = "hash_maps"
 
 #past-topics
+# default-run = "strings"
+# default-run = "vectors"
 # default-run = "packages_crates_modules"
 # default-run = "if_let_and_let_else"
 # default-run = "match_control_flow"
