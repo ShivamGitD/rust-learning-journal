@@ -4,9 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "hash_maps"
+default-run = "errors"
 
 #past-topics
+# default-run = "hash_maps"
 # default-run = "strings"
 # default-run = "vectors"
 # default-run = "packages_crates_modules"
