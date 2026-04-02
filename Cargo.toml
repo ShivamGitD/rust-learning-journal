@@ -4,9 +4,11 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "errors"
+default-run = "traits"
 
 #past-topics
+# default-run = "generic_data_types"
+# default-run = "errors"
 # default-run = "hash_maps"
 # default-run = "strings"
 # default-run = "vectors"
