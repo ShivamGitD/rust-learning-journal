@@ -4,9 +4,10 @@ version = "0.1.0"
 edition = "2024"
 
 #Current-topic
-default-run = "traits"
+default-run = "hello_world"
 
 #past-topics
+# default-run = "traits"
 # default-run = "generic_data_types"
 # default-run = "errors"
 # default-run = "hash_maps"
@@ -29,7 +30,6 @@ default-run = "traits"
 # default-run = "guessing_game"
 # default-run = "hello_world"
 
-[dependencies]
-
 # To install rand use cargo build and to update it latest version use cargo update
-rand = "0.9.2"
+[dependencies]
+rand = "0.10.3"
